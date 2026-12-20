@@ -1,7 +1,4 @@
 # PS4 BlackFiles 
-<a href="https://buymeacoffee.com/elruso">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="110">
-</a>
 
 **PS4 BlackFiles** es un explorador de archivos y gestor de paquetes para PlayStation 4, desarrollado por **Blacklab | Group**. Su interfaz de dos paneles permite navegar por el almacenamiento de la consola y de una unidad USB al mismo tiempo.
 
@@ -23,3 +20,9 @@
 ## Agradecimientos
 
 Gracias a **Lapy** por PS4-Xplorer, nuestro punto de partida, y por sus explicaciones sobre el sistema de archivos de PS4. Gracias a **LightningMods** y al equipo de **Itemzflow** por el módulo que usamos, a **Sleirsgoevy** y **Specter** por sus aportes, y a **Apollo Save Tool** y a los desarrolladores de las herramientas **Orbis** por sus referencias. Gracias también a **Yan** y **KOBE** por prestarnos sus PS4 para las pruebas.
+
+## Apoya el proyecto
+
+<a href="https://buymeacoffee.com/elruso">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="110">
+</a>
