@@ -24,7 +24,7 @@
 
 ## Agradecimientos
 
-Gracias a **Lapy** por PS4-Xplorer, nuestro punto de partida, y por sus explicaciones sobre el sistema de archivos de PS4. Gracias a **LightningMods** y al equipo de **Itemzflow** por el módulo que usamos, a **Sleirsgoevy** y **Specter** por sus aportes, y a **Apollo Save Tool** y a los desarrolladores de las herramientas **Orbis** por sus referencias. Gracias también a **Yan** y **KOBE** por prestarnos sus PS4 para las pruebas.
+Gracias al **Lapy** por PS4-Xplorer, nuestro punto de partida, y por sus explicaciones sobre el sistema de archivos de PS4. Gracias también a **Yan** y **KOBE** por prestarnos sus PS4 para las pruebas.
 
 ![Explorador de PS4 BlackFiles](screenshots/002.png)
 ![Explorador de PS4 BlackFiles](screenshots/003.png)
