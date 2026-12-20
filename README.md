@@ -2,8 +2,9 @@ PS4 BlackFiles
 PS4 BlackFiles es un explorador de archivos y gestor de paquetes para PlayStation 4, desarrollado por Blacklab | Group. Su interfaz de dos paneles permite navegar por el almacenamiento de la consola y de una unidad USB al mismo tiempo.
 
 Versión v8.2 (rc88) · Español e inglés · Entorno principal de pruebas: PS4 13.52
-[!WARNING]
-Usa el modo avanzado con cuidado. Borrar, mover, renombrar o sobrescribir archivos de la consola puede provocar pérdida de datos, dañar juegos instalados o impedir el funcionamiento de la PS4 si afecta archivos críticos. Guarda copias de seguridad y, si desconoces la función de un archivo o carpeta, no lo modifiques.
+
+> [!WARNING]
+> **Use Advanced Mode with care.** Deleting, moving, renaming, or overwriting files on the console can cause data loss, corrupt installed games, or prevent the PS4 from starting if critical system files are affected. Back up important data before making changes. If you’re unsure what a file or folder does, leave it untouched.
 
 📂 Funciones
 - Explorador de dos paneles. Consulta juegos instalados, tamaños y espacio disponible. Cambia entre USB 1 y USB 2.
