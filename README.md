@@ -3,10 +3,6 @@
 
 ## Apoya el proyecto
 
-<a href="https://buymeacoffee.com/elruso">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="110">
-</a>
-
 <a href="https://ko-fi.com/venenodcuba">
   <img src="https://storage.ko-fi.com/cdn/kofi3.png" alt="Support PS4 BlackFiles on Ko-fi" width="110">
 </a>
