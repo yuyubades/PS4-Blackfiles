@@ -1,6 +1,6 @@
 # PS4 BlackFiles 
 ## Capturas en PS4
-![Explorador de PS4 BlackFiles](screenshots/001.png)
+![Explorador de PS4 BlackFiles](screenshots/002.png)
 **PS4 BlackFiles** es un explorador de archivos y gestor de paquetes para PlayStation 4, desarrollado por **Blacklab | Group**. Su interfaz de dos paneles permite navegar por el almacenamiento de la consola y de una unidad USB al mismo tiempo.
 
 **Versión v7.9 (r79) · Español e inglés · Entorno principal de pruebas PS4 12.52**
