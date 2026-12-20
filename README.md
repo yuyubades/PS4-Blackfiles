@@ -7,6 +7,8 @@
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="110">
 </a>
 
+[Apoya PS4 BlackFiles en Ko-fi](https://ko-fi.com/venenodcuba)
+
 **PS4 BlackFiles** es un explorador de archivos y gestor de paquetes para PlayStation 4, desarrollado por **Blacklab | Group**. Su interfaz de dos paneles permite navegar por el almacenamiento de la consola y de una unidad USB al mismo tiempo.
 
 **Versión v7.9 (r79) · Español e inglés · Entorno principal de pruebas PS4 12.52**
