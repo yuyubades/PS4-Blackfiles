@@ -1,9 +1,9 @@
-PS4 BlackFiles
-PS4 BlackFiles es un explorador de archivos y gestor de paquetes para PS4, desarrollado por Blacklab|Group. Su interfaz de dos paneles permite ver el almacenamiento de la consola y una unidad USB al mismo tiempo.
 <a href="https://buymeacoffee.com/elruso">
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
        alt="Buy Me a Coffee" width="140">
 </a>
+PS4 BlackFiles
+PS4 BlackFiles es un explorador de archivos y gestor de paquetes para PS4, desarrollado por Blacklab|Group. Su interfaz de dos paneles permite ver el almacenamiento de la consola y una unidad USB al mismo tiempo.
 
 Revisión actual: v4.8 (r48) · Idiomas: español e inglés
 Funciones
