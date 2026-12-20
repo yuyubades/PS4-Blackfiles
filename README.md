@@ -1,12 +1,6 @@
 # PS4 BlackFiles 
 
 
-## Apoya el proyecto
-
-<a href="https://ko-fi.com/venenodcuba">
-  <img src="https://storage.ko-fi.com/cdn/kofi3.png" alt="Support PS4 BlackFiles on Ko-fi" width="110">
-</a>
-
 **PS4 BlackFiles** es un explorador de archivos y gestor de paquetes para PlayStation 4, desarrollado por **Blacklab | Group**. Su interfaz de dos paneles permite navegar por el almacenamiento de la consola y de una unidad USB al mismo tiempo.
 
 **Versión v7.9 (r79) · Español e inglés · Entorno principal de pruebas PS4 12.52**
@@ -25,6 +19,21 @@
 ## Agradecimientos
 
 Gracias al **Lapy** por PS4-Xplorer, nuestro punto de partida, y por sus explicaciones sobre el sistema de archivos de PS4. Gracias también a **Yan** y **KOBE** por prestarnos sus PS4 para las pruebas.
+
+## Apoya el proyecto
+
+<a href="https://ko-fi.com/venenodcuba">
+  <img src="https://storage.ko-fi.com/cdn/kofi3.png" alt="Support PS4 BlackFiles on Ko-fi" width="110">
+</a>
+
+### ₿ Support development
+
+Support **PS4 BlackFiles** with Bitcoin donations.
+
+**Bitcoin — on-chain**
+bc1q7svhkmjus9szmfkxan8akn8s4zds9dmfzf4q85jgchr6xc3ee69s5k28p5
+
+Thank you for supporting **Blacklab | Group**!
 
 ![Explorador de PS4 BlackFiles](screenshots/002.png)
 ![Explorador de PS4 BlackFiles](screenshots/003.png)
