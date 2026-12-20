@@ -11,7 +11,7 @@ PS4 BlackFiles is a file explorer and package manager for PlayStation 4, develop
 - Packages grouped by game. Displays the base game with its cover art and groups its updates, DLC, and other add-ons. Expand or collapse groups to keep the view organized.
 - Installation queue. Add PKGs from both USB drives, remove eligible pending items, and monitor their source, transfer speed, and progress.
 - Selective export. Choose which components to copy and optionally create a folder named after the game on the destination USB drive. You can also add or remove queued packages during export.
-- File and game management. View details and uninstall games from the Console panel. Advanced Mode lets you copy, move, delete, create, or rename files and folders, and uninstall individual updates or DLC.
+- File and game management. View details and uninstall games from the Console panel. Advanced Mode lets you copy, move, delete, create, or rename files and folders.
 - Organized Advanced Mode. Shows installed games first, followed by system folders, with separate section headings and the /dev folder name highlighted in red.
 - System information. View the system software version, storage information, and APU temperature.
 - Language selection. Switch between Spanish and English and retain your selection when reopening the application.
