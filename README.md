@@ -33,7 +33,8 @@ If you’d like to support the development of PS4 BlackFiles, you can contribute
 <a href="https://ko-fi.com/venenodcuba">
   <img src="https://storage.ko-fi.com/cdn/kofi3.png" alt="Support PS4 BlackFiles on Ko-fi" width="110">
 </a>
-## BTC: bc1q7svhkmjus9szmfkxan8akn8s4zds9dmfzf4q85jgchr6xc3ee69s5k28p5
+
+## ₿ BTC: bc1q7svhkmjus9szmfkxan8akn8s4zds9dmfzf4q85jgchr6xc3ee69s5k28p5
 
 Thank you for supporting Blacklab | Group!
 
