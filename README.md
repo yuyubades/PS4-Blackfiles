@@ -1,40 +1,41 @@
-PS4 BlackFiles
-PS4 BlackFiles es un explorador de archivos y gestor de paquetes para PlayStation 4, desarrollado por Blacklab | Group. Su interfaz de dos paneles permite navegar por el almacenamiento de la consola y de una unidad USB al mismo tiempo.
+## PS4 BlackFiles
+PS4 BlackFiles is a file explorer and package manager for PlayStation 4, developed by Blacklab | Group. Its dual-pane interface lets you browse console storage and a USB drive side by side.
 
-Versión v8.2 (rc88) · Español e inglés · Entorno principal de pruebas: PS4 13.52
+## Version v8.2 (rc88) · Spanish and English · Primary test environment: PS4 13.52
 
 > [!WARNING]
 > **Use Advanced Mode with care.** Deleting, moving, renaming, or overwriting files on the console can cause data loss, corrupt installed games, or prevent the PS4 from starting if critical system files are affected. Back up important data before making changes. If you’re unsure what a file or folder does, leave it untouched.
 
-📂 Funciones
-- Explorador de dos paneles. Consulta juegos instalados, tamaños y espacio disponible. Cambia entre USB 1 y USB 2.
-- Paquetes agrupados por juego. Muestra el juego base con su carátula y agrupa sus actualizaciones, DLC y otros complementos. Los grupos se pueden desplegar y recoger para organizar la vista.
-- Cola de instalación. Agrega PKG de ambas unidades USB, quita los pendientes que estén habilitados y consulta el origen, la velocidad y el progreso.
-- Exportación selectiva. Elige qué componentes copiar y si quieres crear una carpeta con el nombre del juego en el destino USB. También puedes agregar o quitar paquetes durante la exportación.
-- Gestión de archivos y juegos. Consulta detalles y solicita la desinstalación desde el panel Consola. El modo avanzado permite copiar, mover, borrar, crear o renombrar archivos y carpetas, y desinstalar actualizaciones o DLC individualmente.
-- Vista avanzada organizada. Presenta primero los juegos instalados y después las carpetas del sistema, con encabezados separados y el nombre de /dev destacado en rojo.
-- Información del sistema. Consulta la versión del software, el almacenamiento y la temperatura de la APU.
-- Idioma. Cambia entre español e inglés y conserva la selección al volver a abrir la aplicación.
-🎮 Controles
-- L2: abre el Explorador.
-- R2: abre Sistema.
-- X: abre carpetas o despliega y recoge los grupos de juegos, según la asignación de botones de la consola.
-- L1: inicia la revisión de PKG para instalar en modo normal.
-- R1: abre la exportación en modo normal.
-- OPTIONS: muestra las acciones disponibles para el elemento seleccionado.
-- R3: muestra u oculta una cola activa.
-La leyenda en pantalla indica los controles disponibles en cada ventana.
-Agradecimientos
-Gracias a Lapy por PS4-Xplorer, nuestro punto de partida, y por sus explicaciones sobre el sistema de archivos de PS4. Gracias también a Yan y KOBE por prestarnos sus PS4 para las pruebas.
-☕ Apoya el proyecto
-Si quieres apoyar el desarrollo de PS4 BlackFiles, puedes hacerlo mediante Ko-fi o con una donación en Bitcoin.
+## 📂 Features
+- Dual-pane file explorer. View installed games, sizes, and available storage. Switch between USB 1 and USB 2.
+- Packages grouped by game. Displays the base game with its cover art and groups its updates, DLC, and other add-ons. Expand or collapse groups to keep the view organized.
+- Installation queue. Add PKGs from both USB drives, remove eligible pending items, and monitor their source, transfer speed, and progress.
+- Selective export. Choose which components to copy and optionally create a folder named after the game on the destination USB drive. You can also add or remove queued packages during export.
+- File and game management. View details and uninstall games from the Console panel. Advanced Mode lets you copy, move, delete, create, or rename files and folders, and uninstall individual updates or DLC.
+- Organized Advanced Mode. Shows installed games first, followed by system folders, with separate section headings and the /dev folder name highlighted in red.
+- System information. View the system software version, storage information, and APU temperature.
+- Language selection. Switch between Spanish and English and retain your selection when reopening the application.
+## 🎮 Controls
+- L2: opens Explorer.
+- R2: opens System.
+- X: opens folders or expands and collapses game groups, depending on the console’s button assignment.
+- L1: opens the PKG installation review in Normal Mode.
+- R1: opens export options in Normal Mode.
+- OPTIONS: shows the available actions for the selected item.
+- R3: shows or hides an active queue.
+The on-screen legend shows the controls available in each panel.
+Acknowledgments
+Thanks to Lapy for PS4-Xplorer, our starting point, and for his explanations of the PS4 filesystem. Thanks also to Yan and KOBE for lending us their PS4 consoles for testing.
+
+## ☕ Support the project
+If you’d like to support the development of PS4 BlackFiles, you can contribute through Ko-fi or donate Bitcoin.
+
 <a href="https://ko-fi.com/venenodcuba">
-  <img src="https://storage.ko-fi.com/cdn/kofi3.png" alt="Apoya PS4 BlackFiles en Ko-fi" width="110">
+  <img src="https://storage.ko-fi.com/cdn/kofi3.png" alt="Support PS4 BlackFiles on Ko-fi" width="110">
 </a>
+## BTC: bc1q7svhkmjus9szmfkxan8akn8s4zds9dmfzf4q85jgchr6xc3ee69s5k28p5
 
-BTC: bc1q7svhkmjus9szmfkxan8akn8s4zds9dmfzf4q85jgchr6xc3ee69s5k28p5
-
-¡Gracias por apoyar a Blacklab | Group!
+Thank you for supporting Blacklab | Group!
 
 ![Explorador de PS4 BlackFiles](screenshots/002.png)
 ![Explorador de PS4 BlackFiles](screenshots/003.png)
