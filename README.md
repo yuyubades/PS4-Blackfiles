@@ -6,7 +6,8 @@
 **Versión v7.9 (r79) · Español e inglés · Entorno principal de pruebas PS4 12.52**
 
 ## Funciones
-
+## Capturas en PS4
+![Explorador de PS4 BlackFiles](screenshots/003.png)
 - **Explorador de dos paneles.** Consulta juegos instalados, tamaños y espacio disponible. Cambia entre USB 1 y USB 2.
 - **Paquetes agrupados por juego.** El explorador muestra el juego base con su carátula y agrupa sus updates, DLC y otros complementos.
 - **Cola de instalación.** Agrega PKG de ambas unidades USB, quita los pendientes que estén habilitados y consulta el origen, la velocidad y el progreso.
