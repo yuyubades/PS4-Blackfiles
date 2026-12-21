@@ -1,7 +1,7 @@
 ## PS4 BlackFiles
 PS4 BlackFiles is a file explorer and package manager for PlayStation 4, developed by Blacklab | Group. Its dual-pane interface lets you browse console storage and a USB drive side by side.
 
-## Version v8.2 (rc88) · Spanish and English · Primary test environment: PS4 13.52
+## PS4 BlackFiles v8.5 Beta adds NTFS USB support.
 
 > [!WARNING]
 > **Use Advanced Mode with care.** Deleting, moving, renaming, or overwriting files on the console can cause data loss, corrupt installed games, or prevent the PS4 from starting if critical system files are affected. Back up important data before making changes. If you’re unsure what a file or folder does, leave it untouched.
