@@ -43,6 +43,7 @@ PS4 BlackFiles is a file explorer and package manager for PlayStation 4, develop
 - **R1** opens export options in Normal Mode.
 - **OPTIONS** shows the available actions for the selected item.
 - **R3** shows or hides an active queue.
+- Press **Back (○) three times** from the Explorer root to close the application when no tasks are pending.
 
 Follow the on-screen legend for your console’s Confirm and Back button assignments.
 
