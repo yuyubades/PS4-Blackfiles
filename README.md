@@ -150,6 +150,7 @@ Language preferences are saved automatically. Additional language packs are not 
 
 ## 📸 Screenshots
 
+![PS4 BlackFiles NTFS](screenshots/007.png)
 ![PS4 BlackFiles Explorer](screenshots/002.png)
 ![PS4 BlackFiles Explorer](screenshots/003.png)
 ![PS4 BlackFiles Explorer](screenshots/004.png)
