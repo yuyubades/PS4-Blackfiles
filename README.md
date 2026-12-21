@@ -52,6 +52,7 @@ Follow the on-screen legend for your console’s Confirm and Back button assignm
 ![PS4 BlackFiles Explorer](screenshots/002.png)
 ![PS4 BlackFiles Explorer](screenshots/003.png)
 ![PS4 BlackFiles Explorer](screenshots/004.png)
+![PS4 BlackFiles Explorer](screenshots/NTFS.png)
 
 ## Acknowledgments
 
