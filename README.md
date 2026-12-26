@@ -2,6 +2,14 @@
 
 PS4 BlackFiles is a file explorer, package manager, and save backup tool for PlayStation 4, developed by **Blacklab | Group**. Its dual-pane interface lets you browse console storage and USB drives side by side.
 
+You can support BlackFiles through Ko-fi or Bitcoin.
+
+ <a href="https://ko-fi.com/venenodcuba">
+    <img src="https://storage.ko-fi.com/cdn/kofi3.png" alt="Support PS4 BlackFiles on Ko-fi" width="420">
+  </a>
+
+**BTC** `bc1q7svhkmjus9szmfkxan8akn8s4zds9dmfzf4q85jgchr6xc3ee69s5k28p5`
+
 ## v10.1 Our biggest update since the initial release.
 
 [Download from GitHub Releases](https://github.com/yuyubades/PS4-Blackfiles/releases)
