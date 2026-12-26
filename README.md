@@ -2,7 +2,7 @@
 
 PS4 BlackFiles is a file explorer, package manager, and save backup tool for PlayStation 4, developed by **Blacklab | Group**. Its dual-pane interface lets you browse console storage and USB drives side by side.
 
-## v10.1
+## v10.1 Our biggest update since the initial release.
 
 [Download from GitHub Releases](https://github.com/yuyubades/PS4-Blackfiles/releases)
 
