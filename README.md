@@ -1,152 +1,129 @@
 # PS4 BlackFiles
 
-PS4 BlackFiles is a file explorer and package manager for PlayStation 4, developed by **Blacklab | Group**. Its dual-pane interface lets you browse console storage and USB drives side by side.
+PS4 BlackFiles is a file explorer, package manager, and save backup tool for PlayStation 4, developed by **Blacklab | Group**. Its dual-pane interface lets you browse console storage and USB drives side by side.
 
-## v9.0 Beta (rc151)
+## v10.0
 
 [Download from GitHub Releases](https://github.com/yuyubades/PS4-Blackfiles/releases)
 
-### What's new since v8.5
+### What's new since v9.9
 
-- Completely redesigned **System** dashboard with a new card-based layout.
-- Added automatic console model identification (Fat, Slim and Pro), estimated CUH series, APU model and system software information.
-- Added a unified storage overview for Internal Storage, Extended Storage, USB 1 and USB 2.
-- Added USB file system identification with visual differentiation between exFAT and NTFS.
-- Added configurable APU temperature alerts.
-- Added native PS4 notifications for completed and failed installation and export queues.
-- Added a compact progress bar to the application header when the main progress window is hidden.
-- Added recursive folder copying between panels, including subfolders and empty directories.
-- Expanded Advanced Mode functionality with PKG installation support.
-- Replaced the **L1 Move** shortcut with a context-sensitive **L1 Install** action.
-- Improved file and folder selection, transfer monitoring and confirmation dialogs.
-- Redesigned interface icons, controller shortcuts, typography and visual consistency.
-- Improved English and Spanish translations.
-- Additional minor improvements.
+- **Saves tab** for browsing internal saves, backing them up to USB, and restoring them later.
+- **FC 27 squad updates** from a USB drive or online through **BlackFiles Server**.
+- **Pause and resume PKG exports** to USB. Pause one export, copy another, then resume the first from its saved progress.
+- **Grouped transfer queues** keep the base game and completed packages visible at 100% until the last update or add-on in the group finishes.
+- **Third USB drive support on PS4 Pro**, with three USB positions in System on Pro models and two on other models.
+- **HB Store over HTTPS** as a right-panel source when PKG Online is enabled in the HB Preview variant.
+- **Original and Matrix themes**, with the selected theme saved between sessions.
+- Updated controller icons, aligned button legends and source selectors, and a centered zoom animation for the active tab.
+- Explorer tips alternate every six seconds. Folder navigation only shows a loading dialog when the operation takes longer than one second.
+- Clean installations start in **Spanish** with the **Original** theme. NTFS, PKG Online, Advanced Mode, and temperature alerts start disabled.
 
-> [!WARNING]
-> **NTFS compatibility is still being tested across different USB flash drives and external disks.** If NTFS-3G detects that a volume was not cleanly unmounted, BlackFiles may still list its files while exporting, creating folders or deleting files fails with **error 45** during the write mount.
->
-> If this happens, connect the drive to Windows, open **Properties → Tools → Error checking**, then use **Eject** before reconnecting it to the PS4. In testing, this restored write access even when Windows reported no file system errors.
->
-> NTFS export speeds vary by drive. Wait for file operations to finish before removing the USB drive.
+## 📂 Explorer
 
-> [!WARNING]
-> **Use Advanced Mode with care.** Deleting, renaming or overwriting files on the console can cause data loss, corrupt installed games or prevent the PS4 from starting if critical system files are affected. Back up important data before making changes. If you’re unsure what a file or folder does, leave it untouched.
-
-## 📂 Features
-
-- Browse installed games, file sizes and available storage in a dual-pane explorer.
-- Support for internal storage, extended storage and up to two connected USB drives.
-- Support for exFAT and experimental NTFS storage.
-- Automatically switch to the other available USB drive when the active drive is disconnected.
-- View game covers and group base games with their updates, DLC and other detected add-ons.
-- Expand or collapse game groups on both exFAT and NTFS drives.
-- Review PKGs before installation and monitor their source, transfer speed and progress in the queue.
-- Add additional packages to an active installation queue.
+- Browse installed games, file sizes, and available space on internal, extended, and USB storage.
+- Identify exFAT and NTFS drives in the storage overview and source selector.
+- Group base games with their updates, DLC, and other detected add-ons. Expand or collapse groups on supported exFAT and NTFS drives.
+- Review PKGs before installation and add more packages to an active installation queue.
 - Export selected game components to the current USB folder or create a folder named after the game.
-- View game details and uninstall games, updates and supported add-ons.
-- Monitor ongoing transfers while browsing through the compact header progress bar.
-- Receive native PS4 notifications when installation and export queues finish or encounter errors.
-- Switch between English and Spanish. BlackFiles saves your language preference.
+- View game details and uninstall games, updates, and supported add-ons.
+- Continue browsing while transfers run. The header shows compact progress when the transfer window is hidden.
+- Refresh the destination list as individual exports finish, even when more packages remain in the queue.
+- Delete unrelated items during an export. BlackFiles protects the source and destination paths used by the transfer.
+
+The source selector shows available USB drives with their file system and total capacity. Online sources use a globe icon and an **HTTPS** label.
+
+> [!WARNING]
+> **NTFS compatibility remains experimental.** If a volume was not cleanly unmounted, BlackFiles may list its files while writing, creating folders, or deleting fails with **error 45**.
+>
+> If that happens, check the drive in Windows under **Properties → Tools → Error checking**, then use **Eject** before reconnecting it to the PS4.
+>
+> Export speeds vary by drive. Wait for file operations to finish before removing a USB drive.
+
+## 💾 Saves
+
+The **Saves** tab groups saved games by title. The left panel shows internal saves, and the right panel shows backups on the selected USB drive or updates from BlackFiles Server.
+
+### Back up and restore
+
+1. Select a connected USB drive in the right panel.
+2. Select an internal save and press **R1 — Copy to USB**.
+3. To restore a backup later, select it in the USB panel and use **L1** when the restore action appears.
+
+USB backups are stored under `PS4/BLACKF/SAVE`. BlackFiles preserves the save's display name and internal slot identifier. When a backup already exists, BlackFiles asks before overwriting it. It stages the new copy before replacing the previous backup.
+
+### Update FC 27 squads
+
+You can update FC 27 squads **offline from USB** or **online through BlackFiles Server**.
+
+- Enable **PKG Online** in System to make **BlackFiles Server** available in the Saves source selector.
+- Press **□** to refresh the server catalog.
+- Expand the game group and select a squad update. BlackFiles shows the date alongside the name when the source folder includes it in the expected format.
+- Check the update. The screen shows download progress, speed, and the result of the compatibility check.
+- When the update is marked **Ready to apply (L1)**, press **L1**. After a successful application, BlackFiles removes the temporary download.
+
+## 📦 Transfers
+
+- Press **X** on the applicable export row to pause or resume it. Each paused export keeps its own progress.
+- Paused exports show a gray progress bar. On resume, BlackFiles checks the source and partial copy before continuing.
+- The active export prioritizes the remaining updates and add-ons for its game before moving to another game. Completed packages stay in the group at **100%** until its last package finishes.
+- Press **R3** to show or hide the transfer window. The compact header progress remains available while browsing.
+- Installation and export queues can show native PS4 notifications on completion or failure.
 
 ## 💀 Advanced Mode
 
-Advanced Mode provides access to additional file management operations and system directories.
+Advanced Mode adds system-directory browsing and file management. You can select multiple files and folders, copy directory structures between panels, and create, rename, or delete folders where supported. Sensitive directories such as `/dev` are highlighted in red.
 
-- Browse system files and folders.
-- Select multiple files and directories.
-- Copy files and entire directory structures between panels.
-- Preserve subfolders and empty directories during recursive copying.
-- Create, rename and delete folders where supported.
-- Install PKG files directly from USB storage.
-- Access installed games above the system directory listing.
-- Identify sensitive directories such as `/dev`, highlighted in red.
+To copy files or folders, open the destination in one panel, select the source items in the other panel with **□**, then press **R1** and confirm.
 
-To copy files or folders, open the destination directory in one panel, select the source items in the other panel using **□**, then press **R1** and confirm the operation.
+**L1 Install** is available when Internal or Extended Storage is selected on the left and a supported USB source is selected on the right. **L3** toggles Advanced Mode from Explorer when the shortcut is available. The confirmation dialog plays an alert sound when enabling Advanced Mode from System.
 
-The **L1 Install** action is available when the left panel displays Internal or Extended Storage and the right panel displays a connected USB drive.
+> [!WARNING]
+> **Use Advanced Mode with care.** Deleting, renaming, or overwriting files on the console can cause data loss, corrupt games, or prevent the PS4 from starting if critical system files are affected. Back up important data before making changes.
 
 > [!NOTE]
-> Recursive copying to and from NTFS drives remains experimental. Existing destination items are not overwritten. If a transfer is interrupted, check the destination before retrying.
+> Recursive copying to and from NTFS drives remains experimental. If a transfer is interrupted, check the destination before retrying.
 
-## 🖥️ System Dashboard
+## 🖥️ System
 
-The redesigned System tab provides an overview of the console and its connected storage devices.
+- Console model identification for PS4 Fat, Slim, and Pro.
+- Estimated CUH series, APU information, system software version, and current APU temperature.
+- Capacity, free space, and usage bars for internal and extended storage, plus capacity and file system information for available USB drives.
+- Controls for **PKG Online**, **NTFS**, **Advanced Mode**, **Language**, and **Theme**.
+- **English** and **Spanish** interface options, plus **Original** and **Matrix** themes. Language and theme preferences are saved automatically.
 
-- Console model identification (Fat, Slim and Pro).
-- Estimated CUH series.
-- APU model identification.
-- System software version.
-- Real-time APU temperature monitoring.
-- Internal and extended storage information.
-- USB 1 and USB 2 capacity and file system information.
-- Storage usage bars and available space indicators.
-- NTFS support toggle.
-- Advanced Mode toggle.
-- Language selection.
-- Configurable temperature alerts.
-
-## 🌡️ Temperature Alerts
-
-BlackFiles monitors the APU temperature while the application is running and can display native PS4 notifications when the selected temperature threshold is reached.
-
-Available settings:
+### Temperature alerts
 
 | Setting | First notification |
 | --- | --- |
-| Off | Disabled |
+| **Off** | **Disabled by default on clean installations** |
 | 70 °C | 70 °C |
 | 75 °C | 75 °C |
-| **80 °C** | **80 °C — Default** |
+| 80 °C | 80 °C |
 | 85 °C | 85 °C |
 | 90 °C | 90 °C |
 
-- Temperature readings are checked every five seconds.
-- Additional alerts are triggered at 5 °C increments up to 90 °C.
-- Each alert resets when the temperature falls 5 °C below its threshold.
-- Alert preferences are saved between sessions.
+BlackFiles checks the APU temperature every five seconds. After the selected threshold, additional notifications can appear in 5 °C increments up to 90 °C. Each alert resets once the temperature drops 5 °C below its threshold. The selected setting is saved between sessions.
 
-> [!NOTE]
-> Temperature monitoring is informational only. BlackFiles does not modify fan speed, cooling profiles or the console’s built-in thermal protection. Monitoring stops when BlackFiles closes and may pause while the application is suspended.
-
-## 🔔 Native Notifications
-
-BlackFiles can display native PS4 system notifications for the following events:
-
-- Installation queue completed.
-- Export queue completed.
-- Installation errors.
-- Export errors.
-- High APU temperature.
-
-Notifications follow the language selected in BlackFiles.
+Temperature monitoring is informational. It does not control fan speed or modify the console's built-in thermal protection. Monitoring stops when BlackFiles closes and may pause while the application is suspended.
 
 ## 🎮 Controls
 
 | Button | Action |
 | --- | --- |
-| **L2** | Open Explorer. |
-| **R2** | Open System. |
-| **D-pad** | Navigate lists, switch panels and adjust settings. |
-| **Confirm** | Open folders, view details or expand and collapse game groups. |
-| **□** | Select or deselect files, folders and packages. |
-| **R1** | Export game components in Normal Mode or copy files and folders in Advanced Mode. |
-| **L1** | Review PKGs for installation when available. |
-| **OPTIONS** | Show available actions for the selected item. |
-| **△** | Open the panel source selector. |
-| **R3** | Show or hide an active queue. |
+| **L2 / R2** | Move left or right between Explorer, Saves, and System. Navigation stops at the first and last tab. |
+| **D-pad** | Navigate lists, switch panels, and adjust settings. |
+| **Confirm** | Open folders, view details, expand groups, or confirm a selection. |
+| **□** | Mark or unmark items. Refresh BlackFiles Server when its source panel is active. |
+| **R1** | Export game components, copy files in Advanced Mode, or back up a save to USB. |
+| **L1** | Review PKGs for installation, restore a save from USB, or apply a compatible FC 27 squad update. |
+| **L3** | Toggle Advanced Mode in Explorer when available. |
+| **OPTIONS** | Show actions for the selected item. |
+| **△** | Open the source selector when available. |
+| **R3** | Show or hide an active transfer queue. |
 | **Back** | Return to the previous folder or screen. |
 
-Press **Back (○) three times** from the Explorer root to close the application when no tasks are pending.
-
-Follow the on-screen legend for your console’s Confirm and Back button assignments.
-
-## 🌐 Languages
-
-- English
-- Spanish
-
-Language preferences are saved automatically. Additional language packs are not included in this release.
+Press **Back three times from the Explorer root** to close BlackFiles when no tasks are pending. Follow the on-screen legend for your console's Confirm and Back assignments.
 
 ## 📸 Screenshots
 
@@ -156,35 +133,23 @@ Language preferences are saved automatically. Additional language packs are not 
 ![PS4 BlackFiles Explorer](screenshots/004.png)
 ![PS4 BlackFiles NTFS](screenshots/NTFS.png)
 
-## 📦 Release Information
+## 🧪 In testing
 
-| Information | Details |
-| --- | --- |
-| Version | v9.0 Beta |
-| Revision | rc151 |
-| Title ID | `RUSO02026` |
-| Platform | PlayStation 4 |
-| Primary test environment | Firmware 13.52 |
-| Package size | 12.19 MiB |
-| Developer | Blacklab \| Group |
+- **Physical USB port identification.** A third USB drive is supported on PS4 Pro. Reliably identifying whether a drive is connected to the front-left, front-right, or rear port is still under investigation.
+- **NTFS write compatibility.** Write operations and recursive transfers are still being tested across USB devices.
+- **Recent visual adjustments.** The optical centering of tab titles during zoom and clipping of the sliding Explorer tips still need verification on console in both themes and languages.
+- **Generic USB save restoration.** Handling of read and close errors and long paths still needs further hardening.
+- **Performance.** Saves responsiveness on slow USB drives and Explorer source-switching times still need to be measured on console.
 
-**SHA-256**
+## Credits
 
-`f834c3812d492c5070570f5df9354d2c05eab8772407a2a921481a0f0af8972a`
+**Lapy** created PS4-Xplorer, the starting point for BlackFiles, and shared his knowledge of the PS4 filesystem.
 
-[Download the latest release](https://github.com/yuyubades/PS4-Blackfiles/releases)
+**LightningMods** and the **Itemzflow team** contributed the module used in BlackFiles. We also recognize **Sleirsgoevy** and **Specter** for their contributions to the community.
 
-NTFS support remains experimental. Additional hardware testing is required to confirm compatibility, recursive transfer performance and native notification behavior across different devices and firmware versions.
+The **Apollo Save Tool** team's work provided a reference for the Saves tab, especially for reading USB backups and checking squad updates before applying them. The **Orbis tools** developers provided tools and technical references used during development.
 
-## Acknowledgments
-
-Thanks to **Lapy** for PS4-Xplorer, our starting point, and for sharing his knowledge of the PS4 filesystem.
-
-Thanks to **LightningMods** and the **Itemzflow team** for the module used in BlackFiles, and to **Sleirsgoevy** and **Specter** for their contributions to the community.
-
-Thanks to the **Apollo Save Tool** team and the developers of the **Orbis tools** for their tools and references.
-
-Special thanks to **Yan** and **KOBE** for lending us their PS4 consoles for testing.
+**Yan** and **KOBE** lent us their PS4 consoles for testing.
 
 ## ☕ Support the project
 
@@ -195,5 +160,3 @@ You can support BlackFiles through Ko-fi or Bitcoin.
 </a>
 
 **BTC** `bc1q7svhkmjus9szmfkxan8akn8s4zds9dmfzf4q85jgchr6xc3ee69s5k28p5`
-
-Thank you for supporting **Blacklab | Group**!
