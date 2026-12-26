@@ -135,7 +135,6 @@ Press **Back three times from the Explorer root** to close BlackFiles when no ta
 
 ## 🧪 In testing
 
-- **Physical USB port identification.** A third USB drive is supported on PS4 Pro. Reliably identifying whether a drive is connected to the front-left, front-right, or rear port is still under investigation.
 - **NTFS write compatibility.** Write operations and recursive transfers are still being tested across USB devices.
 - **Recent visual adjustments.** The optical centering of tab titles during zoom and clipping of the sliding Explorer tips still need verification on console in both themes and languages.
 - **Generic USB save restoration.** Handling of read and close errors and long paths still needs further hardening.
